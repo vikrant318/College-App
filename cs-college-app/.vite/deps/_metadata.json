@@ -1,0 +1,102 @@
+{
+  "hash": "b581216a",
+  "configHash": "8f2bb3a8",
+  "lockfileHash": "b29c815b",
+  "browserHash": "13ef8721",
+  "optimized": {
+    "@monaco-editor/react": {
+      "src": "../../node_modules/@monaco-editor/react/dist/index.mjs",
+      "file": "@monaco-editor_react.js",
+      "fileHash": "be403c5d",
+      "needsInterop": false
+    },
+    "firebase/app": {
+      "src": "../../node_modules/firebase/app/dist/esm/index.esm.js",
+      "file": "firebase_app.js",
+      "fileHash": "fadf60f6",
+      "needsInterop": false
+    },
+    "firebase/auth": {
+      "src": "../../node_modules/firebase/auth/dist/esm/index.esm.js",
+      "file": "firebase_auth.js",
+      "fileHash": "ba9beb5a",
+      "needsInterop": false
+    },
+    "firebase/firestore": {
+      "src": "../../node_modules/firebase/firestore/dist/esm/index.esm.js",
+      "file": "firebase_firestore.js",
+      "fileHash": "10170268",
+      "needsInterop": false
+    },
+    "jspdf-autotable": {
+      "src": "../../node_modules/jspdf-autotable/dist/jspdf.plugin.autotable.mjs",
+      "file": "jspdf-autotable.js",
+      "fileHash": "a0707f68",
+      "needsInterop": false
+    },
+    "jspdf": {
+      "src": "../../node_modules/jspdf/dist/jspdf.es.min.js",
+      "file": "jspdf.js",
+      "fileHash": "fbd9b0b4",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "28e5c543",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "e19d8323",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "3cf03871",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "15630418",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-ZQaqVjc_": {
+      "file": "chunk-ZQaqVjc_.js",
+      "isDynamicEntry": false
+    },
+    "html2canvas-CW6XG7FN": {
+      "file": "html2canvas-CW6XG7FN.js",
+      "isDynamicEntry": true
+    },
+    "index.es-BtKVEGw7": {
+      "file": "index.es-BtKVEGw7.js",
+      "isDynamicEntry": true
+    },
+    "index.esm-B5c9mIdk": {
+      "file": "index.esm-B5c9mIdk.js",
+      "isDynamicEntry": false
+    },
+    "purify.es-Bs6ax0fY": {
+      "file": "purify.es-Bs6ax0fY.js",
+      "isDynamicEntry": true
+    },
+    "react-CThHjvpn": {
+      "file": "react-CThHjvpn.js",
+      "isDynamicEntry": false
+    },
+    "react-dom-C77LyAhs": {
+      "file": "react-dom-C77LyAhs.js",
+      "isDynamicEntry": false
+    },
+    "typeof-BdMjYPx-": {
+      "file": "typeof-BdMjYPx-.js",
+      "isDynamicEntry": false
+    }
+  }
+}
