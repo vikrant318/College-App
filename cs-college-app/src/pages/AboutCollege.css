@@ -1,0 +1,83 @@
+.about-page {
+  font-family: "Poppins", sans-serif;
+  background-color: #f7faff;
+  color: #333;
+  min-width: 0;
+}
+
+.about-banner {
+  background-image: url("takshshilagroup_cover.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: rgb(39, 89, 154);
+  text-align: center;
+  padding: 50px 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  background-color: rgba(0, 0, 0, 0.5);
+  filter: blur(2px);
+  min-width: 0;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  min-width: 0;
+}
+
+.about-container h2 {
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+.about-container h3 {
+  margin-top: 30px;
+  color: #007bff;
+}
+
+.about-container ul {
+  margin-left: 20px;
+  line-height: 1.8;
+}
+
+.about-container p {
+  line-height: 1.7;
+  font-size: 16px;
+  word-break: break-word;
+}
+
+@media (max-width: 900px) {
+  .about-container {
+    padding: 10px 4px;
+    margin: 20px auto;
+  }
+  .about-banner {
+    padding: 30px 8px;
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-container {
+    padding: 4px 2px;
+    border-radius: 6px;
+    margin: 10px auto;
+  }
+  .about-banner {
+    padding: 16px 2px;
+    font-size: 1rem;
+  }
+  .about-container h2 {
+    font-size: 1.1rem;
+  }
+  .about-container h3 {
+    font-size: 1rem;
+  }
+  .about-container p {
+    font-size: 0.97rem;
+  }
+}

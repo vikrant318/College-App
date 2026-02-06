@@ -1,0 +1,72 @@
+.files-page {
+  padding: 20px;
+}
+
+.upload-zone {
+  border: 2px dashed rgba(255,255,255,0.1);
+  border-radius: var(--radius);
+  padding: 32px;
+  text-align: center;
+  margin: 20px 0;
+  background: var(--glass);
+}
+
+.upload-icon {
+  font-size: 3em;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.upload-btn {
+  margin-top: 16px;
+}
+
+.files-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.file-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: var(--glass);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.file-icon {
+  font-size: 2em;
+}
+
+.file-info {
+  flex: 1;
+}
+
+.file-name {
+  display: block;
+  font-weight: 600;
+}
+
+.file-meta {
+  font-size: 0.9em;
+  color: var(--muted);
+}
+
+.file-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  font-size: 0.9em;
+}
+
+.action-btn.secondary {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.1);
+}

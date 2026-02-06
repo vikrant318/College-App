@@ -1,0 +1,103 @@
+.lessons-page {
+  max-width: 1100px;
+  margin: 4px auto;
+  padding: 10px;
+}
+
+.lessons-header h2 {
+  margin: 0 0 6px 0;
+  text-align: center;
+}
+
+.lessons-header p {
+  margin: 0 0 18px 0;
+  color: #555;
+  text-align: center;
+}
+
+.lessons-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.lesson-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lesson-card h3 {
+  margin: 0 0 8px 0;
+}
+
+.lesson-summary {
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.lesson-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 8px 12px;
+  background: #0b74de;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #0b74de;
+  border: 1px solid #0b74de;
+}
+
+@media (max-width: 600px) {
+  .lessons-page { padding: 12px; }
+}
+.animated-content {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  animation: slideUp 0.8s ease;
+}
+
+.animate-slide {
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

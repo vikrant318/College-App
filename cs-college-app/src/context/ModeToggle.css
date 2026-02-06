@@ -1,0 +1,56 @@
+.mode-toggle-container {
+  position: relative;
+  display: inline-block;
+}
+
+.mode-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.mode-btn:hover {
+  background: #4338ca;
+}
+
+.mode-dropdown {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+  z-index: 10;
+}
+
+.mode-dropdown button {
+  background: transparent;
+  border: none;
+  padding: 10px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.mode-dropdown button:hover {
+  background-color: #f3f4f6;
+}
+.top-nav{ display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.top-nav .auth-link{ margin-left:auto; }
+
+/* assume ModeToggle nav ke end me mount hota hai */
+.top-nav > :last-child{
+  flex-basis:100%;
+  display:flex;
+  justify-content:flex-end;
+  margin-top:6px;
+}
+.mode-dropdown{ position: absolute; z-index: 1000; }
